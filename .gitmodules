@@ -1,0 +1,3 @@
+[submodule "aave__aave-v4/lib/forge-std"]
+	path = aave__aave-v4/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
